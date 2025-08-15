@@ -5,3 +5,6 @@ parte muscular comestible de los animales, especialmente de aquellos destinados 
 
 ## Platos Principales
 ganado ovino, bovino, porcino y las aves de corral, mientras que las especies complementarias son el ganado caprino, equino y la caza (mayor y menor).
+
+## Bebidas Recomendadas
+Para una parrillada, las mejores bebidas para acompañar las carnes incluyen cervezas, vinos tintos, cócteles, y opciones sin alcohol como aguas frescas o jugos de frutas. La elección dependerá del tipo de carne, los gustos personales y si se busca una opción refrescante o más intensa. 
