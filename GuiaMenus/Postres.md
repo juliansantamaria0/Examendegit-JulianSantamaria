@@ -13,3 +13,6 @@ Panettone, la Navidad más dulce de Italia.
 
 ## Bebidas Recomendadas
 vinos de postre (Moscato, Sauternes), licores (Amaretto, Grand Marnier) o incluso cócteles dulces. 
+
+## Consejos
+fijarse en el color y olor, optar por cortes magros, usar hierbas y especias, marinar la carne, controlar los tiempos de cocción y tomar precauciones durante la preparación.  
