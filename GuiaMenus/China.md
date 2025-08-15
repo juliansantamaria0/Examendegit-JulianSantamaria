@@ -5,3 +5,6 @@ es conocida por su rica diversidad de sabores, técnicas de cocción y ingredien
 
 ## Platos Principales
 el pato pekinés, el cerdo agridulce, el pollo kung pao, el arroz frito, el chop suey y el chow mein, entre otros. 
+
+## Bebidas Recomendadas
+té verde, té de jazmín o té oolong
