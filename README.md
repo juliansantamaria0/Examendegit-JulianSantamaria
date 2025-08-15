@@ -4,16 +4,16 @@ Bienvenido a la **Guía de Menús Gastronómicos**, una recopilación de menús 
 ​
 ## Tipos de Cocina
 ​
-- [Cocina Italiana](menus/Italiana.md): Descubre los sabores tradicionales de Italia con platos como pizza, pasta y risotto.
-- [Cocina Mexicana](menus/Mexicana.md): Vive la experiencia de México con tacos, enchiladas y margaritas.
-- [Cocina Japonesa](menus/Japonesa.md): Sushis, ramen y más delicias niponas.
-- [Cocina India](menus/India.md): Platos especiados como curry y biryani.
-- [Cocina China](menus/China.md): Dumplings, pato pekinés y arroz frito.
-- [Cocina Francesa](menus/Francesa.md): Crepes, ratatouille y elegantes postres.
-- [Cocina Mediterránea](menus/Mediterranea.md): Platos frescos como ensaladas y pescados.
-- [Cocina Vegetariana](menus/Vegetareana.md): Opciones saludables y sin carne.
-- [Cocina de Carnes](menus/Carnes.md): Asados, parrilladas y más.
-- [Postres](menus/Postres.md): Dulces tentaciones para terminar con broche de oro.
+- [Cocina Italiana](GuiaMenus/Italiana.md): Descubre los sabores tradicionales de Italia con platos como pizza, pasta y risotto.
+- [Cocina Mexicana](GuiaMenus/Mexicana.md): Vive la experiencia de México con tacos, enchiladas y margaritas.
+- [Cocina Japonesa](GuiaMenus/Japonesa.md): Sushis, ramen y más delicias niponas.
+- [Cocina India](GuiaMenus/India.md): Platos especiados como curry y biryani.
+- [Cocina China](GuiaMenus/China.md): Dumplings, pato pekinés y arroz frito.
+- [Cocina Francesa](GuiaMenus/Francesa.md): Crepes, ratatouille y elegantes postres.
+- [Cocina Mediterránea](GuiaMenus/Mediterranea.md): Platos frescos como ensaladas y pescados.
+- [Cocina Vegetariana](GuiaMenus/Vegetareana.md): Opciones saludables y sin carne.
+- [Cocina de Carnes](GuiaMenus/Carnes.md): Asados, parrilladas y más.
+- [Postres](GuiaMenus/Postres.md): Dulces tentaciones para terminar con broche de oro.
 ​
 ## Cómo Usar Esta Guía
 ​
