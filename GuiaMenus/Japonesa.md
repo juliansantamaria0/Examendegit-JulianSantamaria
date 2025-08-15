@@ -5,3 +5,7 @@ se caracteriza por su frescura, presentación cuidada, y equilibrio de sabores, 
 
 ## Platos Principales
 sushi, ramen, tempura, yakisoba y gyozas.
+
+## Bebidas Recomendadas
+Para acompañar la comida japonesa, hay una variedad de bebidas recomendadas, tanto alcohólicas como no alcohólicas. Algunas opciones populares incluyen: cerveza japonesa (como Asahi, Kirin o Sapporo), sake, vino blanco (especialmente Chardonnay o Sauvignon Blanc para sushi), té verde, Ramune (un refresco gaseoso con sabor a limón-lima), y bebidas probióticas como Yakult. 
+
