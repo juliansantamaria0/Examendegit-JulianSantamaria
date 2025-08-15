@@ -15,3 +15,6 @@ Mac'n'cheese, Estados Unidos.
 
 ## Bebidas Recomendadas
 la bebida de almendra (muy ligera), la bebida de avena (cremosa), la bebida de soja (rica en proteínas) o la bebida de coco (con un toque tropical), entre otras
+
+## Consejos
+enfocarse en la variedad y equilibrio de alimentos vegetales, incluyendo frutas, verduras, granos integrales, legumbres, nueces y semillas. 
