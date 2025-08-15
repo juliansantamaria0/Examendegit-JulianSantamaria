@@ -5,3 +5,6 @@ alto consumo de vegetales, frutas, granos integrales, legumbres, frutos secos, s
 
 ## Platos Principales
 a paella, el cuscús, el hummus, la pasta, la ratatouille y el falafel.
+
+## Bebidas Recomendadas
+agua, vino tinto (con moderación y junto con las comidas), y ocasionalmente té o café.
