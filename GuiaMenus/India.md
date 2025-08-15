@@ -8,3 +8,7 @@ curry hasta arroz y panes.
 
 ## Bebidas Recomendadas
 el lassi, el Masala Chai, y la leche dorada
+
+
+## Consejos
+es importante considerar la planificación anticipada, la variedad de sabores y texturas, y crear un ambiente acogedor.
