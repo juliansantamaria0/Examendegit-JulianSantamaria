@@ -1,1 +1,5 @@
 # Menú Cocina Italiana
+
+
+## Descripción
+es rica y variada, destacándose por su uso de ingredientes autóctonos como el maíz, los chiles y el aguacate, y por sus diversas técnicas culinarias.
