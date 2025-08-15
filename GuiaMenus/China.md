@@ -8,3 +8,6 @@ el pato pekinés, el cerdo agridulce, el pollo kung pao, el arroz frito, el chop
 
 ## Bebidas Recomendadas
 té verde, té de jazmín o té oolong
+
+## Consejos
+Se recomienda servir primero a los demás antes que a uno mismo, especialmente a los mayores o anfitriones, y nunca rechazar un plato que se ofrezca, a menos que se tenga una alergia.
